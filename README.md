@@ -3,22 +3,6 @@
 This is a cloud-based diabetes support platform with separate role-based systems for Admin, Coach, and Patient.
 Done and developed by Azaan, Auwes and Yanaal.
 
-## Project Structure
-
-insulink-v1/
-├── frontend/ ← All frontend UIs
-│ ├── admin/
-│ ├── coach/
-│ ├── patient/
-│ ├── common/
-├── backend/ ← All backend APIs
-│ ├── admin/
-│ ├── coach/
-│ ├── patient/
-├── shared/
-│ ├── middleware/
-
-
 ## Getting Started
 
 ### Backend Setup
