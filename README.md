@@ -27,15 +27,16 @@ node admin/admin-app.js
 
 ---
 
-### Frontend Preview
+### Frontend Setup
 
 You can serve the frontend using:
 
 cd insulink-v1/frontend
 npx serve .
 
-
 Then open `index.html` in your browser
+
+Otherwise, navitage to the localhost port after running `npm run dev` in the frontend directory.
 
 ---
 
